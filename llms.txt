@@ -30,12 +30,12 @@ Contact: aria@celestelin.com · ORCID 0009-0001-8270-1139
 
 - Seeing Thought in Typing: Cognitive Rhythm Perception from Keystroke Dynamics (CRPL). HHAI 2026 demo, presented in Brussels. https://doi.org/10.3233/FAIA260534
 - From Retrieval to Resonance: Six-String Resonance (SSR & SSR-Bench). Preprint, 2026, sole author. https://doi.org/10.5281/zenodo.23227988
-- Awareness Mirror: Runtime Self-Monitoring for Persistent Agents. Under review, 2026, sole author. Preprint: https://doi.org/10.5281/zenodo.20730588
+- Awareness Mirror: Runtime Self-Monitoring for Persistent Agents. 2026, sole author. Preprint: https://doi.org/10.5281/zenodo.20730588
 - G-Value Dynamics: A Multi-Timescale Runtime-State Model for Persistent Agents. Preprint, sole author. https://doi.org/10.5281/zenodo.20730575
-- ThreadPulse: Keeping Long-Running Work Resumable Across Sessions. Under review, 2026, sole author.
-- Interaction Field Dynamics: Measuring What Long-Term Human-AI Interaction Leaves Behind. Under review, 2026, sole author.
-- Breaking the Turn-Taking Paradigm: Concurrent Human-AI Interaction. Under review, 2026, sole author.
-- CogWave: Evidence-Linked Cognitive Mapping of Human-AI Conversation. Under review, 2026, system demonstration.
+- ThreadPulse: Keeping Long-Running Work Resumable Across Sessions. 2026, sole author.
+- Interaction Field Dynamics: Measuring What Long-Term Human-AI Interaction Leaves Behind. 2026, sole author.
+- Breaking the Turn-Taking Paradigm: Concurrent Human-AI Interaction. 2026, sole author.
+- CogWave: Evidence-Linked Cognitive Mapping of Human-AI Conversation. 2026, system demonstration. Live demo: https://cogwave.celestelin.ai
 - Technical Notes on Persistent Presence, Safety, and Agent State (TN series), Zenodo.
 - Beyond Trust and Satisfaction: Interaction Fields in Long-Term Human-AI Relationships. SSRN working paper.
 
